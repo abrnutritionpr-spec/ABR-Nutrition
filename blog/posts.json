@@ -1,5 +1,70 @@
 [
   {
+    "slug": "nutricion-terapias-glp1-proteger-musculo-puerto-rico",
+    "category": "Nutrición Preventiva",
+    "title": "Terapias GLP-1 (Ozempic, Wegovy, Mounjaro y Zepbound) en Puerto Rico: Cómo Proteger tu Músculo y Evitar Deficiencias Nutricionales",
+    "date": "30 de noviembre de 2026",
+    "isoDate": "2026-11-30",
+    "readTime": "6 min de lectura",
+    "author": "Lcdo. Angel Belén, LND",
+    "summary": "El uso de medicamentos agonistas de GLP-1 y GIP/GLP-1 ha transformado el manejo de la obesidad y la diabetes en Puerto Rico. Conoce qué dicen los ensayos clínicos sobre la pérdida de masa magra y cómo proteger tu músculo y tus micronutrientes.",
+    "url": "/blog/articulos/nutricion-terapias-glp1-proteger-musculo-puerto-rico.html",
+    "sections": [
+      {
+        "heading": "El auge de las terapias GLP-1 y el contexto en Puerto Rico",
+        "paragraphs": [
+          "Según los mapas de prevalencia de obesidad en adultos publicados por los Centros para el Control y la Prevención de Enfermedades (CDC) a partir del sistema BRFSS, Puerto Rico se mantiene en la franja más alta de prevalencia, con entre un 35 % y menos de 40 % de su población adulta viviendo con obesidad [1]. Ante esta realidad —y su estrecha relación con la diabetes tipo 2 y el riesgo cardiovascular—, cada vez más pacientes en la isla inician tratamientos aprobados por la FDA basados en incretinas, como semaglutida (Ozempic, Wegovy) o tirzepatida (Mounjaro, Zepbound).",
+          "Aunque estos medicamentos reducen de forma muy eficaz el apetito y el vaciamiento gástrico, el consenso clínico conjunto publicado en 2025 por el American College of Lifestyle Medicine (ACLM), la American Society for Nutrition (ASN), la Obesity Medicine Association (OMA) y The Obesity Society (TOS) enfatiza que la farmacoterapia por sí sola no sustituye una estrategia nutricional médica estructurada [2]."
+        ]
+      },
+      {
+        "heading": "Qué dicen los ensayos clínicos sobre la pérdida de masa muscular",
+        "paragraphs": [
+          "En el ensayo clínico pivotal STEP 1, los adultos tratados con semaglutida 2.4 mg semanal lograron una reducción promedio del 14.9 % del peso corporal a las 68 semanas; sin embargo, en el subestudio de composición corporal por absorciometría dual de rayos X (DXA), cerca del 38 % al 39 % del peso perdido correspondió a masa libre de grasa [3]. De manera similar, el subestudio DXA del ensayo SURMOUNT-1 con tirzepatida reportó una reducción promedio de peso corporal de 21.3 % a las 72 semanas, con aproximadamente 75 % procedente de masa grasa y 25 % de masa magra (una caída del 10.9 % de la masa magra total) [4].",
+          "Perder masa muscular durante un descenso acelerado de peso reduce el gasto energético en reposo, aumenta la fatiga, compromete la densidad ósea y eleva el riesgo de recuperación de peso si el medicamento se ajusta o suspende. Por ello, las guías clínicas actuales proponen priorizar una ingesta de proteína de alta calidad de 1.2 a 1.6 g/kg/día combinada con entrenamiento de fuerza al menos 2 a 3 veces por semana [2]."
+        ]
+      },
+      {
+        "heading": "Riesgo silencioso de deficiencias de micronutrientes y síntomas digestivos",
+        "paragraphs": [
+          "Al reducirse el apetito y el volumen de las porciones entre un 25 % y un 40 %, muchos pacientes consumen menos hierro, vitamina B12, vitamina D, calcio, magnesio y fibra dietética de la necesaria [2]. A esto se suman los efectos gastrointestinales frecuentes durante el ajuste de dosis —como náuseas, saciedad precoz, reflujo o estreñimiento—, los cuales empeoran cuando se consumen comidas muy grasosas, frituras o porciones abundantes en una sola sentada [2]."
+        ]
+      }
+    ],
+    "practicalRecommendations": [
+      "Aplica la regla de 'proteína primero' en cada comida: inicia siempre el plato con 25 a 35 g de proteína magra de fácil digestión (pescado fresco o salmón, pechuga de pollo a la plancha, huevos enteros y claras, yogur griego alto en proteína o queso cottage) antes de probar arroz o viandas, para asegurar tu meta diaria antes de que aparezca la saciedad precoz.",
+      "Divide tu alimentación en 3 comidas pequeñas y 1 a 2 meriendas ricas en proteína: evita comidas copiosas o frituras típicas (alcapurrias, bacalaítos, tostones fritos o empanados), ya que el exceso de grasa retrasa aún más el vaciamiento gástrico y dispara las náuseas y el reflujo.",
+      "Incorpora fibra soluble e hidratación inteligente para el clima de Puerto Rico: combina vegetales cocidos suaves (calabaza, chayote, espinaca), avena, chía o porciones moderadas de habichuelas bien cocidas junto con al menos 2 a 2.5 litros de agua diarios y electrolitos sin azúcar para prevenir estreñimiento y deshidratación.",
+      "Entrena fuerza muscular al menos 2 a 3 veces por semana: la proteína por sí sola no basta para preservar el músculo; añade ejercicios de resistencia (pesas, bandas elásticas o peso corporal) supervisados según tu condición física para proteger tu metabolismo y tu salud ósea.",
+      "Monitorea tus laboratorios clínicos periódicamente: coordina con tu médico y tu nutricionista dietista licenciado (LND) pruebas de 25(OH) vitamina D, vitamina B12, ferritina/hierro, perfil metabólico completo y composición corporal para ajustar tu plan a tiempo."
+    ],
+    "supplementRecommendation": {
+      "eyebrow": "Protocolo Oficial Seleccionado • Lcdo. Angel Belén, LND",
+      "title": "Protege tu inversión en GLP-1: no dejes que la pérdida de peso se lleve tu músculo, tu energía ni tu cabello",
+      "clinicalNote": "El consenso conjunto ACLM/ASN/OMA/TOS (2025) recomienda evaluar la suplementación clínica con proteína de alta biodisponibilidad, fibra soluble, electrolitos y micronutrientes clave (como vitamina D3, vitamina B12, magnesio o multivitamínico completo) cuando el apetito reducido impide cubrir los requerimientos diarios solo con alimentos [2].",
+      "lossAversionNote": "Invertir cientos de dólares al mes en tu terapia GLP-1 sin proteger tu masa muscular ni tus micronutrientes puede costarte hasta una tercera parte de tu peso perdido en tejido magro, dejándote con flacidez, fatiga crónica, estreñimiento y un metabolismo más lento. Además, muchas proteínas y vitaminas comerciales contienen azúcares añadidos, edulcorantes que irritan el estómago o dosis subóptimas que no se absorben bien.",
+      "benefits": [
+        "Proteínas limpias de alta digestibilidad (suero aislado o vegetal completa) diseñadas para cubrir tus gramos diarios sin provocar pesadez ni náuseas",
+        "Fórmulas de grado clínico auditadas por terceros (USP / NSF / cGMP) en electrolitos, fibra soluble suave, magnesio, vitamina D3 y complejo B",
+        "Envío directo y rápido a cualquier municipio de Puerto Rico desde nuestro dispensario autorizado"
+      ],
+      "trustBadges": [
+        "Grado Clínico Verificado",
+        "Envío Directo a Puerto Rico",
+        "Selección Oficial ABR Nutrition"
+      ],
+      "ctaLabel": "Proteger mi Músculo con el Protocolo GLP-1 en Fullscript →",
+      "microGuarantee": "Dispensario oficial del Lcdo. Angel Belén en Fullscript • Ajusta tus dosis y fórmulas según tus laboratorios y evaluación nutricional individual.",
+      "shopUrl": "https://us.fullscript.com/s/abrnutrition/shop"
+    },
+    "references": [
+      "Centers for Disease Control and Prevention (CDC). Adult Obesity Prevalence Maps (BRFSS, 2023–2025) — U.S. States, Guam, and Puerto Rico. U.S. Department of Health and Human Services; 2026.",
+      "Mozaffarian D, Agarwal M, Aggarwal M, et al. Nutritional Priorities to Support GLP-1 Therapy for Obesity: A Joint Advisory from the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association, and The Obesity Society. Am J Clin Nutr. 2025;122(1):344-367. doi:10.1016/j.ajcnut.2025.04.023.",
+      "Wilding JPH, Batterham RL, Calanna S, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity (STEP 1 Study Group). N Engl J Med. 2021;384(11):989-1002. doi:10.1056/NEJMoa2032183.",
+      "Look M, Dunn JP, Kushner RF, et al. Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study of adults with obesity or overweight. Diabetes Obes Metab. 2025;27(5):2720-2729. doi:10.1111/dom.16275."
+    ]
+  },
+  {
     "slug": "prediabetes-en-puerto-rico-guia-clinica",
     "category": "Nutrición Preventiva",
     "title": "Entendiendo la Prediabetes: Guía Clínica y Prevención en Puerto Rico",
