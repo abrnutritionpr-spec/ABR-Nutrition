@@ -1,14 +1,20 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JKYZR77RMW"></script>
+  <!-- Google tag (gtag.js) — diferido tras carga inicial para proteger LCP móvil -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JKYZR77RMW');
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JKYZR77RMW';
+      document.head.appendChild(s);
+    }, 1500);
+  });
 </script>
 
 <meta charset="UTF-8">
@@ -63,8 +69,8 @@
   .center .lead{margin:0 auto}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;
     font-size:.97rem;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none;font-family:var(--font-b)}
-  .btn-primary{background:var(--teal-dark);color:#fff;box-shadow:0 10px 24px rgba(14,143,131,.35)}
-  .btn-primary:hover{background:var(--teal-deep);transform:translateY(-2px);box-shadow:0 14px 30px rgba(14,143,131,.45)}
+  .btn-primary{background:var(--teal-deep);color:#fff;box-shadow:0 10px 24px rgba(10,110,100,.35)}
+  .btn-primary:hover{background:#08574f;transform:translateY(-2px);box-shadow:0 14px 30px rgba(10,110,100,.45)}
   .btn-ghost{background:#fff;color:var(--teal-deep);border:2px solid #cdeee9}
   .btn-ghost:hover{border-color:var(--teal);transform:translateY(-2px)}
   .btn svg{width:18px;height:18px}
@@ -310,7 +316,7 @@
 <header id="header">
   <div class="container">
     <nav>
-      <a class="logo" href="#inicio" aria-label="ABR Nutrition"><img class="logo-img" src="/assets/img/logo-abr.webp" alt="ABR Nutrition" width="560" height="186" decoding="async" fetchpriority="high"></a>
+      <a class="logo" href="#inicio" aria-label="ABR Nutrition"><img class="logo-img" src="/assets/img/logo-abr.webp" alt="ABR Nutrition" width="319" height="106" decoding="async" fetchpriority="high"></a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#proceso">Cómo funciona</a></li>
@@ -329,6 +335,8 @@
     </nav>
   </div>
 </header>
+
+<main>
 
 <!-- ===== HERO ===== -->
 <section class="hero" id="inicio">
@@ -358,10 +366,10 @@
         <div class="photo-ring">
           <div class="ring-slides">
           <img class="on" src="/assets/img/hero-nutricion-clinica.webp" alt="Consulta de nutrición clínica: plan de alimentación con frutas, verduras y cinta métrica" width="353" height="353" decoding="async" fetchpriority="high">
-          <img src="/assets/img/hero-glp1.webp" alt="Plato balanceado con vegetales y proteína junto a plumas de tratamiento GLP-1" width="512" height="512" decoding="async" loading="lazy">
-          <img src="/assets/img/hero-estilo-vida.webp" alt="Personas entrenando al aire libre con agua, un batido verde, frutas y tostada de aguacate en primer plano" width="540" height="540" decoding="async" loading="lazy">
-          <img src="/assets/img/hero-nutricion-deportiva.webp" alt="Atleta sentado en el gimnasio con su botella de batido después de entrenar" width="540" height="540" decoding="async" loading="lazy">
-          <img src="/assets/img/hero-nutricion-enteral.webp" alt="Nutrición enteral y soporte nutricional para pacientes hospitalizados" width="375" height="375" decoding="async" loading="lazy">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/img/hero-glp1.webp" alt="Plato balanceado con vegetales y proteína junto a plumas de tratamiento GLP-1" width="512" height="512" decoding="async" loading="lazy">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/img/hero-estilo-vida.webp" alt="Personas entrenando al aire libre con agua, un batido verde, frutas y tostada de aguacate en primer plano" width="500" height="500" decoding="async" loading="lazy">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/img/hero-nutricion-deportiva.webp" alt="Atleta sentado en el gimnasio con su botella de batido después de entrenar" width="500" height="500" decoding="async" loading="lazy">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/img/hero-nutricion-enteral.webp" alt="Nutrición enteral y soporte nutricional para pacientes hospitalizados" width="375" height="375" decoding="async" loading="lazy">
         </div>
         </div>
         <div class="float-chip chip-b">
@@ -381,8 +389,8 @@
   <div style="overflow:hidden">
     <div class="insurance-track" id="insTrack">
       <div class="ins-card"><img src="/assets/img/plan-first-medical.webp" alt="First Medical" width="255" height="59" decoding="async" loading="lazy"></div>
-      <div class="ins-card"><img src="/assets/img/plan-triple-s.webp" alt="Triple-S" width="520" height="85" decoding="async" loading="lazy"></div>
-      <div class="ins-card"><img src="/assets/img/plan-medicare.webp" alt="Medicare Parte B" width="363" height="110" decoding="async" loading="lazy"></div>
+      <div class="ins-card"><img src="/assets/img/plan-triple-s.webp" alt="Triple-S" width="364" height="60" decoding="async" loading="lazy"></div>
+      <div class="ins-card"><img src="/assets/img/plan-medicare.webp" alt="Medicare Parte B" width="198" height="60" decoding="async" loading="lazy"></div>
       <div class="ins-card"><img src="/assets/img/plan-triple-s-advantage.webp" alt="Triple-S Advantage" width="391" height="53" decoding="async" loading="lazy"></div>
       <div class="ins-card"><img src="/assets/img/plan-mcs-life.webp" alt="MCS Life" width="377" height="104" decoding="async" loading="lazy"></div>
       <div class="ins-card"><img src="/assets/img/plan-mcs-classicare.webp" alt="MCS Classicare" width="424" height="80" decoding="async" loading="lazy"></div>
@@ -566,11 +574,13 @@
 </section>
 
 <!-- ===== FOOTER ===== -->
+</main>
+
 <footer>
   <div class="container">
     <div class="f-grid">
       <div>
-        <img class="f-logo-img" src="/assets/img/logo-abr-footer.webp" alt="ABR Nutrition" width="560" height="186" decoding="async" loading="lazy">
+        <img class="f-logo-img" src="/assets/img/logo-abr-footer.webp" alt="ABR Nutrition" width="319" height="106" decoding="async" loading="lazy">
         <p style="font-size:.9rem">Nutrición hecha para ti y basada en ciencia para mejorar tu salud. Humacao, Puerto Rico, y consultas por videollamada.</p>
         <h4 style="margin-top:22px;margin-bottom:10px">Planes médicos aceptados</h4>
         <div class="f-ins" aria-label="Planes médicos aceptados">
@@ -651,10 +661,12 @@
   (function(){
     const slides=document.querySelectorAll('.ring-slides img'), ring=document.querySelector('.photo-ring');
     if(slides.length<2||!ring||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const hydrate = () => slides.forEach(s => { if (s.dataset.src) { s.src = s.dataset.src; s.removeAttribute('data-src'); } });
+    window.addEventListener('load', () => setTimeout(hydrate, 2000));
     let i=0, paused=false;
     ring.addEventListener('mouseenter',()=>paused=true); ring.addEventListener('mouseleave',()=>paused=false);
     ring.addEventListener('touchstart',()=>paused=true,{passive:true}); ring.addEventListener('touchend',()=>setTimeout(()=>paused=false,3000));
-    setInterval(()=>{ if(paused) return; slides[i].classList.remove('on'); i=(i+1)%slides.length; slides[i].classList.add('on'); },4500);
+    setInterval(()=>{ if(paused) return; hydrate(); slides[i].classList.remove('on'); i=(i+1)%slides.length; slides[i].classList.add('on'); },4500);
   })();
 
 
