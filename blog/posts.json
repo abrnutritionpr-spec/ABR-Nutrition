@@ -1,5 +1,65 @@
 [
   {
+    "slug": "glucosa-ayunas-resistencia-insulina-mesa-boricua-puerto-rico",
+    "category": "Nutrición Preventiva",
+    "title": "Glucosa en Ayunas, Resistencia a la Insulina y Nuestra Mesa Boricua: Guía Clínica para Proteger tu Metabolismo en Puerto Rico",
+    "date": "1 de diciembre de 2026",
+    "isoDate": "2026-12-01",
+    "readTime": "6 min de lectura",
+    "author": "Lcdo. Angel Belén, LND",
+    "summary": "Más de uno de cada tres adultos en Puerto Rico vive con diabetes o prediabetes. Conoce cómo estructurar tu plato criollo, estabilizar la respuesta glucémica y apoyar tu sensibilidad a la insulina con respaldo científico.",
+    "url": "/blog/articulos/glucosa-ayunas-resistencia-insulina-mesa-boricua-puerto-rico.html",
+    "sections": [
+      {
+        "heading": "Panorama metabólico actual en Puerto Rico",
+        "paragraphs": [
+          "En Puerto Rico, la salud metabólica representa una prioridad clínica urgente. De acuerdo con los datos epidemiológicos más recientes del Departamento de Salud de Puerto Rico, más de uno de cada tres adultos en la isla vive con diabetes o prediabetes, y la gran mayoría desconoce sus niveles de hemoglobina glucosilada (A1c) o no ha recibido educación nutricional estructurada en el último año [2].",
+          "Con la llegada de la temporada festiva y el aumento en el consumo de harinas refinadas, bebidas azucaradas y platos altos en densidad calórica, entender cómo responde nuestro organismo a los carbohidratos y cómo estabilizar la sensibilidad a la insulina es fundamental para prevenir complicaciones cardiovasculares y renales a largo plazo."
+        ]
+      },
+      {
+        "heading": "¿Qué ocurre realmente en tu cuerpo cuando hay resistencia a la insulina?",
+        "paragraphs": [
+          "La insulina es la hormona encargada de permitir que la glucosa (azúcar) en sangre entre a nuestras células para convertirse en energía. Cuando existe un consumo crónico de azúcares añadidos, sedentarismo o acumulación de grasa visceral, las células dejan de responder adecuadamente a esta señal. Como resultado, el páncreas produce cada vez más insulina para compensar, elevando de forma silenciosa la glucosa en ayunas, los triglicéridos y la inflamación sistémica años antes de un diagnóstico formal de diabetes tipo 2.",
+          "Las guías clínicas vigentes (Standards of Care in Diabetes—2026 de la Asociación Americana de Diabetes) destacan que intervenir tempranamente mediante patrones de alimentación estructurados, actividad física regular y corrección de deficiencias nutricionales puede retrasar o prevenir eficazmente la progresión hacia la diabetes tipo 2 [1]."
+        ]
+      }
+    ],
+    "practicalRecommendations": [
+      "<strong>Aplica la regla del plato equilibrado en tus comidas criollas:</strong> Llena la mitad del plato con vegetales sin almidón (ensalada verde, chayote, brócoli, habichuelas tiernas o berenjena), un cuarto con proteína magra (pechuga de pollo, pescado fresco, pavo o claras de huevo) y limita el cuarto restante a una sola fuente de carbohidrato complejo (½ taza de arroz combinado con granos, o una porción controlada de viandas hervidas como yautía o malanga).",
+      "<strong>Combina siempre los carbohidratos con fibra soluble y proteína:</strong> Comer granos (habichuelas, garbanzos, lentejas) junto con una porción moderada de arroz reduce significativamente el pico posprandial de glucosa gracias a su contenido de fibra viscosa y proteína vegetal.",
+      "<strong>Inicia tus comidas principales con vegetales y proteína:</strong> Estudios clínicos demuestran que consumir los vegetales y la proteína antes que los almidones ralentiza el vaciamiento gástrico y atenúa la respuesta glucémica después de comer.",
+      "<strong>Sustituye bebidas azucaradas y jugos concentrados:</strong> El consumo habitual de refrescos, jugos comerciales y cafés endulzados aporta cargas rápidas de fructosa y glucosa sin saciedad. Prioriza agua fría, infusiones sin azúcar o agua con gas y limón natural.",
+      "<strong>Camina de 10 a 15 minutos después de la comida más fuerte:</strong> La contracción muscular activa transportadores de glucosa independientes de insulina (GLUT-4), ayudando a reducir el azúcar en sangre inmediatamente después de comer."
+    ],
+    "supplementRecommendation": {
+      "eyebrow": "Protocolo Clínico Verificado • Lcdo. Angel Belén, LND",
+      "title": "¿Tu alimentación diaria te deja con fatiga después de comer o niveles de glucosa al límite?",
+      "clinicalNote": "Ensayos clínicos aleatorizados doble ciego han demostrado que la suplementación con formas biodisponibles de magnesio en personas con deficiencia o resistencia a la insulina mejora significativamente la sensibilidad a la insulina y los parámetros glucémicos en ayunas [3,4,5].",
+      "lossAversionNote": "Los datos clínicos de los Institutos Nacionales de la Salud (NIH) revelan que las personas con resistencia a la insulina pierden mayores cantidades de magnesio a través de la orina, creando un círculo vicioso: a menor magnesio intracelular, peor funciona la insulina [3]. Además, comprar suplementos genéricos de supermercado (como óxido de magnesio de baja absorción) suele traducirse en dinero perdido y molestias digestivas sin impacto metabólico real.",
+      "benefits": [
+        "Formas altamente biodisponibles de magnesio (glicinato / citrato) con excelente tolerancia digestiva",
+        "Fórmulas de grado clínico auditadas por terceros (USP / NSF / cGMP) sin rellenos ni contaminantes",
+        "Envío directo a cualquier municipio de Puerto Rico desde nuestro dispensario autorizado"
+      ],
+      "trustBadges": [
+        "Grado Clínico Certificado",
+        "Selección Oficial ABR Nutrition",
+        "Envío Directo a Puerto Rico"
+      ],
+      "ctaLabel": "Acceder al Dispensario Oficial en Fullscript ABR Nutrition →",
+      "microGuarantee": "Consulta siempre con tu nutricionista o médico antes de iniciar cualquier suplementación, especialmente si utilizas medicamentos hipoglucemiantes o tienes enfermedad renal.",
+      "shopUrl": "https://us.fullscript.com/s/abrnutrition/shop"
+    },
+    "references": [
+      "American Diabetes Association (ADA). Standards of Care in Diabetes—2026: Prevention or Delay of Diabetes and Associated Comorbidities. Diabetes Care. 2026;49(Suppl. 1):S50–S60. doi:10.2337/dc26-S003.",
+      "Rodríguez-Corretjer K, Portela-González J, Cartagena-Nieves W. Informe sobre la diabetes en Puerto Rico, 2025. Sección de Prevención y Control de Condiciones Crónicas, Departamento de Salud de Puerto Rico; 2026.",
+      "National Institutes of Health (NIH) — Office of Dietary Supplements. Magnesium: Fact Sheet for Health Professionals. U.S. Department of Health and Human Services; actualizado enero 2026. https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "Guerrero-Romero F, Tamez-Perez HE, González-González G, et al. Oral magnesium supplementation improves insulin sensitivity in non-diabetic subjects with insulin resistance: a double-blind placebo-controlled randomized trial. Diabetes & Metabolism. 2004;30(3):253–258.",
+      "Rodríguez-Morán M, Guerrero-Romero F. Oral magnesium supplementation improves insulin sensitivity and metabolic control in type 2 diabetic subjects: a randomized double-blind controlled trial. Diabetes Care. 2003;26(4):1147–1152. doi:10.2337/diacare.26.4.1147."
+    ]
+  },
+  {
     "slug": "nutricion-terapias-glp1-proteger-musculo-puerto-rico",
     "category": "Nutrición Preventiva",
     "title": "Terapias GLP-1 (Ozempic, Wegovy, Mounjaro y Zepbound) en Puerto Rico: Cómo Proteger tu Músculo y Evitar Deficiencias Nutricionales",
