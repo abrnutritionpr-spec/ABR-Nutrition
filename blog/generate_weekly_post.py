@@ -436,21 +436,27 @@ ESTUDIOS REALES OBTENIDOS DE NIH PUBMED (puedes citarlos exactamente y complemen
 REGLAS ESTRICTAS:
 1. Usa ÚNICAMENTE fuentes clínicas revisadas por pares y agencias regulatorias validadas. Prohibido inventar estudios, DOIs o estadísticas.
 2. Cita las referencias dentro de los párrafos usando [1], [2], [3] correspondiendo exactamente al orden del arreglo "references".
-3. Incluye 2 o 3 secciones clínicas en "sections" (con contexto epidemiológico y realidad alimentaria de Puerto Rico).
-4. Incluye 4 o 5 "practicalRecommendations" (cada elemento debe ser un string simple, opcionalmente iniciando con <strong>Título corto:</strong> descripción) adaptadas a la mesa y alimentos disponibles en Puerto Rico.
+3. Optimización SEO en español para Puerto Rico:
+   - "title": idealmente entre 50 y 65 caracteres (máximo 72), incluyendo la palabra clave principal y "Puerto Rico" de forma natural para que Google no lo corte en los resultados.
+   - "summary" (se usa como meta description): entre 140 y 158 caracteres, claro, informativo y con intención de clic.
+   - "slug": corto y limpio (4 a 7 palabras clave en minúsculas separadas por guiones, sin acentos ni palabras de relleno).
+   - "sections": 2 o 3 secciones clínicas con subtítulos ("heading") formulados con términos reales que buscan los pacientes en Google en Puerto Rico.
+4. Calidad lingüística y contexto culinario real de Puerto Rico:
+   - Redacta en español clínico impecable y natural (sin anglicismos ni palabras inexistentes como "sabotizan").
+   - Incluye 4 o 5 "practicalRecommendations" (cada elemento debe ser un string simple iniciando con <strong>Título corto:</strong> descripción) usando únicamente alimentos e ingredientes culinarios reales disponibles en supermercados de Puerto Rico (p. ej. aceite de oliva extra virgen, aguacate del país, pescado fresco, pechuga de pollo, huevos, yogur griego, avena, habichuelas, gandules, chayote, calabaza, viandas).
 5. Orientación de suplementación: {topic_info['supplement_hint']}
    - Si clínicamente aplica suplementación, completa "supplementRecommendation" usando psicología de conversión ética (titular poderoso, nota clínica con citas, aversión a la pérdida realista sobre suplementos genéricos de baja biodisponibilidad, 3 beneficios concretos con grado clínico USP/NSF/cGMP y envío directo a Puerto Rico, 3 trustBadges, ctaLabel en acción con flecha "→", microGuarantee responsable y shopUrl exactamente "{FULLSCRIPT_URL}").
    - Si NO es seguro o recomendable sugerir suplementación general, establece "supplementRecommendation": null.
 6. Devuelve ÚNICAMENTE un objeto JSON válido (sin texto adicional) con esta estructura exacta:
 {{
-  "slug": "slug-en-minusculas-sin-acentos-ni-espacios",
+  "slug": "slug-corto-palabras-clave-puerto-rico",
   "category": "Nutrición Preventiva",
-  "title": "...",
+  "title": "Título SEO de 50 a 65 caracteres para Puerto Rico",
   "date": "{format_spanish_date(today)}",
   "isoDate": "{today.isoformat()}",
   "readTime": "6 min de lectura",
   "author": "Lcdo. Angel Belén, LND",
-  "summary": "Resumen de 2 oraciones enfocado en Puerto Rico.",
+  "summary": "Meta descripción clara de 140 a 158 caracteres enfocada en Puerto Rico.",
   "url": "/blog/articulos/slug.html",
   "sections": [
     {{"heading": "...", "paragraphs": ["...", "..."]}},
