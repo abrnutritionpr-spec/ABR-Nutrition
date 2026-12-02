@@ -141,8 +141,9 @@ def pick_topic(existing_posts: list[dict[str, Any]], custom_topic: str) -> dict[
     existing_blob = " ".join(
         f"{p.get('slug', '')} {p.get('title', '')}".lower() for p in existing_posts
     )
+    generic_words = {"nutricion", "salud", "puerto", "rico", "proteina", "adultos", "mayores", "preventiva"}
     for item in PRIORITY_TOPICS:
-        keywords = [w for w in item["key"].split("-") if len(w) > 3]
+        keywords = [w for w in item["key"].split("-") if len(w) >= 3 and w not in generic_words]
         if not any(kw in existing_blob for kw in keywords):
             return item
 
