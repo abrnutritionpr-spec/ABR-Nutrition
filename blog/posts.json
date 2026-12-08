@@ -1,5 +1,64 @@
 [
   {
+    "slug": "sindrome-intestino-irritabile-salud-digestiva-puerto-rico",
+    "category": "Nutrición Preventiva",
+    "title": "Síndrome de Intestino Irritable y Salud Digestiva en PR",
+    "date": "8 de diciembre de 2026",
+    "isoDate": "2026-12-08",
+    "readTime": "6 min de lectura",
+    "author": "Lcdo. Angel Belén, LND",
+    "summary": "Guía clínica basada en evidencia para manejar el síndrome de intestino irritable, la inflamación y la salud digestiva en Puerto Rico.",
+    "url": "/blog/articulos/sindrome-intestino-irritabile-salud-digestiva-puerto-rico.html",
+    "sections": [
+      {
+        "heading": "Fisiopatología del Síndrome de Intestino Irritable y Abordaje Clínico",
+        "paragraphs": [
+          "El Síndrome de Intestino Irritable (IBS) es un trastorno gastrointestinal funcional caracterizado por dolor abdominal recurrente y alteraciones en el hábito intestinal, que pueden manifestarse como estreñimiento, diarrea o una combinación de ambos. En la práctica clínica en Puerto Rico, evaluamos cómo factores como la inflamación subclínica de bajo grado, la alteración en la microbiota intestinal y la hipersensibilidad visceral agravan los síntomas cotidianos de los pacientes. La evidencia científica actual demuestra que intervenciones nutricionales específicas, como la restricción temporal de carbohidratos fermentables de cadena corta (FODMAPs), reducen significativamente la distensión abdominal y el malestar al disminuir la fermentación bacteriana excesiva en el colon [1].",
+          "Asimismo, revisiones sistemáticas recientes y metaanálisis en red subrayan que la modulación de la microbiota mediante cepas probióticas específicas ofrece un alivio sintomático sustancial en pacientes con IBS [2]. Paralelamente, las guías clínicas internacionales para el manejo del estreñimiento crónico [3] y la diarrea crónica [4] enfatizan la importancia de personalizar el tratamiento nutricional según el subtipo predominante del paciente, evitando restricciones dietéticas innecesarias a largo plazo que puedan comprometer el estado nutricional y la diversidad del microbioma."
+        ]
+      },
+      {
+        "heading": "Estrategias Basadas en Evidencia para la Salud Digestiva en Puerto Rico",
+        "paragraphs": [
+          "Adaptar las guías internacionales de gastroenterología al contexto culinario de Puerto Rico es fundamental para lograr una adherencia clínica exitosa. Muchos alimentos tradicionales de nuestra mesa boricua pueden influir de manera directa en la motilidad y la sensibilidad intestinal. El uso de metaanálisis sobre dietas bajas en FODMAP muestra que una fase de restricción guiada, seguida de una reintroducción estructurada, permite identificar los desencadenantes individuales de cada paciente sin sacrificar la calidad de vida ni la nutrición esencial [5].",
+          "Como profesionales de la nutrición clínica, en ABR Nutrition promovemos un enfoque integral que combina la evaluación de la fibra dietética soluble, la modulación microbiótica con cepas clínicas validadas y el manejo del estrés, el cual tiene un impacto directo sobre el eje intestino-cerebro. Este protocolo permite restaurar la función de la barrera intestinal y disminuir la respuesta inflamatoria sistémica asociada a los trastornos digestivos funcionales."
+        ]
+      }
+    ],
+    "practicalRecommendations": [
+      "<strong>Avena y Psyllium:</strong> Incorpora fibra soluble de forma gradual en tus porciones matutinas para regular el tránsito intestinal sin generar exceso de gases.",
+      "<strong>Calabaza y Chayote:</strong> Utiliza viandas y vegetales de fácil digestión en tus sopas y guisados para nutrir la mucosa gástrica sin irritar el colon.",
+      "<strong>Pescado fresco y Pollo:</strong> Prefiere proteínas magras preparadas a la plancha o al horno, evitando frituras y condimentos excessivamente picantes.",
+      "<strong>Hidratación constante:</strong> Consume agua mineral o de coco natural a lo largo del día para mantener una óptima hidratación y favorecer la motilidad intestinal."
+    ],
+    "supplementRecommendation": {
+      "eyebrow": "Protocolo Oficial Seleccionado • Lcdo. Angel Belén, LND",
+      "title": "Kit Clínico de Salud Digestiva y Modulación de Microbiota",
+      "clinicalNote": "Basado en metaanálisis recientes sobre el uso de probióticos específicos y fibra soluble reguladora para el manejo integral del IBS.",
+      "lossAversionNote": "Evita suplementos genéricos de baja biodisponibilidad y cepas no verificadas que no garantizan la supervivencia bacteriana en el tracto digestivo.",
+      "benefits": [
+        "Cepas probióticas con respaldo clínico para reducir la distensión.",
+        "Fibra soluble de alta pureza para normalizar el tránsito intestinal.",
+        "Estándares rigurosos USP, NSF y cGMP de grado médico."
+      ],
+      "trustBadges": [
+        "Grado Clínico Verificado",
+        "Envío Directo a Puerto Rico",
+        "Selección Oficial ABR Nutrition"
+      ],
+      "ctaLabel": "Adquirir Protocolo Clínico en Fullscript →",
+      "microGuarantee": "Acceso seguro a través de dispensario profesional con entrega garantizada a todo Puerto Rico.",
+      "shopUrl": "https://us.fullscript.com/s/abrnutrition/shop"
+    },
+    "references": [
+      "Black CJ, Staudacher HM, Ford AC. Efficacy of a low FODMAP diet in irritable bowel syndrome: systematic review and network meta-analysis. Gut. 2022 Jun;71(6):1117-1126.",
+      "Goodoory VC, Khasawneh M, Black CJ et al. Efficacy of Probiotics in Irritable Bowel Syndrome: Systematic Review and Meta-analysis. Gastroenterology. 2023 Nov;165(5):1206-1218.",
+      "Ihara E, Manabe N, Ohkubo H et al. Evidence-Based Clinical Guidelines for Chronic Constipation 2023. Digestion. 2025;106(1):62-89.",
+      "Ihara E, Manabe N, Ohkubo H et al. Evidence-Based Clinical Guidelines for Chronic Diarrhea 2023. Digestion. 2024;105(6):480-497.",
+      "van Lanen AS, de Bree A, Greyling A. Efficacy of a low-FODMAP diet in adult irritable bowel syndrome: a systematic review and meta-analysis. European journal of nutrition. 2021 Sep;60(6):3505-3522."
+    ]
+  },
+  {
     "slug": "nutricion-deportiva-recuperacion-muscular-clima-tropical-puerto-rico",
     "category": "Nutrición Preventiva",
     "title": "Nutrición Deportiva y Recuperación Muscular en el Clima Tropical de Puerto Rico: Proteína, Hidratación y Electrolitos Basados en Evidencia",
