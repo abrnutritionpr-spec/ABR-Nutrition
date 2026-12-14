@@ -2,8 +2,8 @@ name: Blog Semanal Automático (Borrador para Aprobación)
 
 on:
   schedule:
-    # Todos los lunes a las 8:00 a. m. hora de Puerto Rico (AST = UTC-4)
-    - cron: '0 12 * * 1'
+    # Todos los lunes a las 7:23 a. m. hora de Puerto Rico (AST = UTC-4, minuto fuera de hora pico en GitHub Actions)
+    - cron: '23 11 * * 1'
   workflow_dispatch:
     inputs:
       topic:
