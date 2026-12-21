@@ -1,5 +1,64 @@
 [
   {
+    "slug": "colesterol-ldl-trigliceridos-altos-puerto-rico",
+    "category": "Salud Cardiovascular",
+    "title": "Colesterol LDL y Triglicéridos Altos en Puerto Rico",
+    "date": "21 de diciembre de 2026",
+    "isoDate": "2026-12-21",
+    "readTime": "6 min de lectura",
+    "author": "Lcdo. Angel Belén, LND",
+    "summary": "Estrategias nutricionales basadas en evidencia y el papel del Omega-3 para controlar el colesterol LDL y triglicéridos altos en Puerto Rico.",
+    "url": "/blog/articulos/colesterol-ldl-trigliceridos-altos-puerto-rico.html",
+    "sections": [
+      {
+        "heading": "Impacto Metabólico del Colesterol LDL y los Triglicéridos en Nuestra Población",
+        "paragraphs": [
+          "El manejo de las dislipidemias, caracterizadas por elevaciones en el colesterol de lipoproteínas de baja densidad (LDL) y los triglicéridos séricos, constituye uno de los retos clínicos más significativos para la salud pública en Puerto Rico. Diversos metaanálisis de ensayos clínicos aleatorizados demuestran que la calidad de los alimentos consumidos impacta directamente sobre las concentraciones plasmáticas de LDL, siendo crucial modificar patrones dietéticos basados en grasas saturadas y azúcares refinados [1]. En nuestra mesa boricua, el consumo frecuente de alimentos altamente procesados y fritos incrementa el riesgo cardiometabólico.",
+          "Asimismo, los triglicéridos elevados reflejan frecuentemente alteraciones en el metabolismo de los carbohidratos y el tejido adiposo. Investigaciones recientes evidencian que intervenciones nutricionales dirigidas a modular el microbioma intestinal y optimizar el perfil lipídico mediante ácidos grasos esenciales logran reducciones clínicamente relevantes en pacientes con hipertrigliceridemia y alteraciones metabólicas asociadas [5]."
+        ]
+      },
+      {
+        "heading": "Evidencia Científica del Omega-3 y Estrategias Nutricionales Cardioprotectoras",
+        "paragraphs": [
+          "Los ácidos grasos poliinsaturados Omega-3, específicamente el ácido eicosapentaenoico (EPA) y el ácido docosahexaenoico (DHA), poseen un respaldo científico sólido en la modulación del perfil lipídico y la inflamación sistémica. Revisiones actualizadas sobre la salud cardiovascular destacan que el consumo adecuado de Omega-3 contribuye a disminuir los niveles séricos de triglicéridos y a mejorar la función endotelial [2]. No obstante, es importante señalar que la eficacia clínica de los suplementos de Omega-3 puede variar según la dosis y la pureza del producto, como se ha observado en grandes ensayos clínicos controlados [3].",
+          "Para los pacientes en Puerto Rico, la integración de guías clínicas de la American Heart Association (AHA) y del Departamento de Salud resulta fundamental. Reemplazar grasas menos saludables por fuentes locales cardioprotectoras permite un control lipídico sostenible sin sacrificar la identidad culinaria de nuestra isla."
+        ]
+      }
+    ],
+    "practicalRecommendations": [
+      "<strong>Aceite de oliva extra virgen:</strong> Utiliza aceite de oliva extra virgen para cocinar y aderezar ensaladas en sustitución de mantecas o aceites refinados altos en grasas saturadas.",
+      "<strong>Pescado fresco local:</strong> Incorpora pescados frescos ricos en Omega-3 como el chillo o el salmón al menos dos veces por semana en tus almuerzos o cenas.",
+      "<strong>Aguacate del país:</strong> Añade porciones moderadas de aguacate del país para aportar grasas monoinsaturadas que benefician el perfil lipídico.",
+      "<strong>Avena y legumbres:</strong> Consume avena en el desayuno y habichuelas o gandules guisados para incrementar la ingesta de fibra soluble que ayuda a reducir la absorción de colesterol."
+    ],
+    "supplementRecommendation": {
+      "eyebrow": "Protocolo Oficial Seleccionado • Lcdo. Angel Belén, LND",
+      "title": "Omega-3 de Grado Clínico y Alta Biodisponibilidad",
+      "clinicalNote": "Formulado para apoyar la reducción efectiva de triglicéridos y la protección cardiovascular respaldada por ensayos clínicos recientes [2, 5].",
+      "lossAversionNote": "Evita suplementos comerciales de baja concentración y rancios que no ofrecen pureza ni los niveles terapéuticos de EPA y DHA necesarios para tu salud metabólica.",
+      "benefits": [
+        "Concentración superior de EPA y DHA con certificación de pureza por terceros.",
+        "Apoyo clínico comprobado para disminuir triglicéridos séricos y estrés oxidativo.",
+        "Envío directo y seguro a todo Puerto Rico a través de nuestra plataforma."
+      ],
+      "trustBadges": [
+        "Grado Clínico Verificado",
+        "Envío Directo a Puerto Rico",
+        "Selección Oficial ABR Nutrition"
+      ],
+      "ctaLabel": "Adquirir Omega-3 Clínico →",
+      "microGuarantee": "Productos farmacéuticos seleccionados bajo estricto rigor clínico para garantizar máxima potencia y seguridad.",
+      "shopUrl": "https://us.fullscript.com/s/abrnutrition/shop"
+    },
+    "references": [
+      "Schoeneck M, Iggman D. The effects of foods on LDL cholesterol levels: A systematic review of the accumulated evidence from systematic reviews and meta-analyses of randomized controlled trials. Nutr Metab Cardiovasc Dis. 2021 May 6;31(5):1325-1338.",
+      "Rodriguez D, Lavie CJ, Elagizi A et al. Update on Omega-3 Polyunsaturated Fatty Acids on Cardiovascular Health. Nutrients. 2022 Dec 3;14(23):5146.",
+      "Nicholls SJ, Lincoff AM, Garcia M et al. Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial. JAMA. 2020 Dec 8;324(22):2268-2280.",
+      "Lipid-lowering drugs. The Medical letter on drugs and therapeutics. 2019 Feb 11;61(1565):17-24.",
+      "Lu J, Liu R, Ren H et al. Impact of omega-3 fatty acids on hypertriglyceridemia, lipidomics, and gut microbiome in patients with type 2 diabetes. Med (New York, N.Y.). 2025 Jan 10;6(1):100496."
+    ]
+  },
+  {
     "slug": "higado-graso-metabolico-puerto-rico-nutricion",
     "category": "Nutrición Preventiva",
     "title": "Hígado Graso en Puerto Rico: Cómo Revertir la Grasa Hepática",
