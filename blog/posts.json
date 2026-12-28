@@ -1,5 +1,71 @@
 [
   {
+    "slug": "hipotiroidismo-salud-tiroidea-nutricion-puerto-rico",
+    "category": "Micronutrientes",
+    "title": "Hipotiroidismo y Tiroides en Puerto Rico: Selenio y Nutrición",
+    "date": "28 de diciembre de 2026",
+    "isoDate": "2026-12-28",
+    "readTime": "6 min de lectura",
+    "author": "Lcdo. Angel Belén, LND",
+    "summary": "Aprende cómo optimizar tu tiroides e hipotiroidismo en Puerto Rico con selenio, vitamina D y hierro, sin interferir con tu tratamiento de levotiroxina.",
+    "url": "/blog/articulos/hipotiroidismo-salud-tiroidea-nutricion-puerto-rico.html",
+    "sections": [
+      {
+        "heading": "Micronutrientes esenciales: Selenio, ferritina y el peligro del exceso de yodo",
+        "paragraphs": [
+          "El hipotiroidismo primario en Puerto Rico, con frecuencia originado por la tiroiditis autoinmune de Hashimoto, requiere un abordaje nutricional que va más allá de la simple ingesta calórica. La glándula tiroides presenta la mayor concentración de selenio por gramo de tejido en el cuerpo humano, ya que este oligoelemento es el componente central de las enzimas desyodinasas (responsables de convertir la hormona inactiva T4 en su forma activa T3) y de la glutatión peroxidasa, que protege a la glándula del estrés oxidativo generado durante la síntesis hormonal [1]. Metaanálisis recientes demuestran que la reposición de selenio en pacientes con deficiencia o autoinmunidad activa puede reducir significativamente los títulos de anticuerpos antiperoxidasa tiroidea (anti-TPO) [1, 2].",
+          "Por el contrario, existe el error común en el Caribe de recurrir a suplementos con altas dosis de yodo o algas marinas (kelp). El exceso de yodo puede desencadenar el fenómeno de Wolff-Chaikoff o exacerbar la inflamación tiroidea en personas predispuestas. Asimismo, la síntesis hormonal tiroidea depende críticamente de la enzima peroxidasa tiroidea (TPO), la cual requiere hierro hemínico para operar; por ello, una ferritina sérica disminuida compromete la función tiroidea y debe corregirse clínicamente antes de asumir refractariedad al tratamiento [2]."
+        ]
+      },
+      {
+        "heading": "El mito de los vegetales crucíferos y la absorción de la levotiroxina",
+        "paragraphs": [
+          "Una de las dudas más frecuentes en la consulta nutricional boricua es si alimentos como el repollo, el brócoli o la coliflor deben eliminarse por contener sustancias bociógenas. La evidencia sistemática actual confirma que el consumo dietético habitual de vegetales crucíferos no altera la función tiroidea en personas con un aporte adecuado de micronutrientes, especialmente cuando estos vegetales se cocinan al vapor, salteados o hervidos, proceso térmico que inactiva en gran medida los glucosinolatos [3]. Por ende, no es necesario privarse de estas fuentes ricas en fibra y antioxidantes.",
+          "El verdadero desafío clínico reside en la farmacocinética de la levotiroxina sódica (Synthroid). Este fármaco posee una ventana de absorción estrecha en el tracto digestivo y su biodisponibilidad se desploma ante la presencia de cationes y ciertos nutrientes. El consumo simultáneo de suplementos de hierro, carbonato de calcio, fibra dietética densa, leche o café con leche en el desayuno bloquea significativamente su absorción [1]. Para garantizar una TSH estable, la levotiroxina debe tomarse únicamente con agua en ayunas, distanciando el desayuno al menos 30 a 60 minutos, y separando cualquier suplemento de minerales por un mínimo de cuatro horas."
+        ]
+      },
+      {
+        "heading": "Vitamina D y modulación autoinmune en el paciente tiroideo",
+        "paragraphs": [
+          "A pesar del clima soleado de Puerto Rico, la deficiencia e insuficiencia de 25-hidroxivitamina D es altamente prevalente debido al trabajo en interiores y al uso continuo de protector solar. La vitamina D no solo interviene en la salud ósea, sino que actúa como un potente modulador inmunológico capaz de regular la diferenciación de linfocitos T colaboradores y atenuar la agresión autoinmune contra los tirocitos [4, 5].",
+          "Revisiones sistemáticas y metaanálisis han evidenciado que corregir los niveles séricos de vitamina D en pacientes con tiroiditis de Hashimoto disminuye los anticuerpos tiroideos y contribuye a la estabilidad metabólica general [4]. Todo plan nutricional para la tiroides debe sustentarse en análisis de laboratorio objetivos (perfil tiroideo completo, ferritina y 25(OH)D) para diseñar una intervención individualizada y segura [5]."
+        ]
+      }
+    ],
+    "practicalRecommendations": [
+      "<strong>Incorpora fuentes marinas y proteínas de alta calidad:</strong> Consume semanalmente pescados frescos locales como mero, chillo o atún, acompañados de huevos del país y pechuga de pollo, para obtener selenio orgánico, zinc y aminoácidos como la tirosina.",
+      "<strong>Cocina los vegetales crucíferos sin temor:</strong> Prepara el repollo en ensaladas tibias o saltea brócoli con aceite de oliva extra virgen y ajo, integrándolos junto a viandas locales como chayote o calabaza para asegurar micronutrientes sin riesgo bociógeno.",
+      "<strong>Respeta la ventana de la levotiroxina:</strong> Ingiera su medicamento con un vaso lleno de agua pura al despertar y espere al menos 4 horas antes de tomar suplementos de hierro, calcio, multivitamínicos o antiácidos.",
+      "<strong>Evalúa ferritina y vitamina D en tus laboratorios:</strong> Solicita en tu seguimiento clínico la medición de 25-hidroxivitamina D y ferritina sérica para corregir oportunamente deficiencias que impiden la adecuada conversión hormonal periférica."
+    ],
+    "supplementRecommendation": {
+      "eyebrow": "Protocolo Oficial Seleccionado • Lcdo. Angel Belén, LND",
+      "title": "Protocolo Clínico de Soporte Tiroideo y Micronutrientes",
+      "clinicalNote": "La suplementación con selenometionina orgánica y vitamina D3 colecalciferol solo debe instaurarse con laboratorios en mano y respetando estrictamente una separación de 4 horas de la toma de levotiroxina [1, 4].",
+      "lossAversionNote": "Comprar fórmulas tiroideas comerciales sin supervisión suele aportar dosis excesivas de yodo sintético que inflaman la glándula y compuestos de baja absorción que desestabilizan tus niveles de TSH.",
+      "benefits": [
+        "Selenometionina pura y vitamina D3 de alta biodisponibilidad certificadas por NSF y USP.",
+        "Fórmulas hipoalergénicas libres de excipientes que interfieran con la función gastrointestinal.",
+        "Garantía de potencia clínica y entrega directa climatizada a Puerto Rico."
+      ],
+      "trustBadges": [
+        "Grado Clínico Verificado",
+        "Envío Directo a Puerto Rico",
+        "Selección Oficial ABR Nutrition"
+      ],
+      "ctaLabel": "Acceder al Dispensario Clínico Oficial →",
+      "microGuarantee": "Despacho directo a Puerto Rico con almacenamiento climatizado garantizado.",
+      "shopUrl": "https://us.fullscript.com/s/abrnutrition/shop"
+    },
+    "references": [
+      "Huwiler VV, Maissen-Abgottspon S, Stanga Z, et al. Selenium Supplementation in Patients with Hashimoto Thyroiditis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials. Thyroid. 2024;34(3):295-313. doi:10.1089/thy.2023.0556.",
+      "Peng B, Wang W, Gu Q, et al. Effects of different supplements on Hashimoto's thyroiditis: a systematic review and network meta-analysis. Front Endocrinol (Lausanne). 2024;15:1445878. doi:10.3389/fendo.2024.1445878.",
+      "Galanty A, Grudzińska M, Paździora W, et al. Do Brassica Vegetables Affect Thyroid Function?-A Comprehensive Systematic Review. Int J Mol Sci. 2024;25(7):3988. doi:10.3390/ijms25073988.",
+      "Tang J, Shan S, Li F, et al. Effects of vitamin D supplementation on autoantibodies and thyroid function in patients with Hashimoto's thyroiditis: A systematic review and meta-analysis. Medicine (Baltimore). 2023;102(52):e36759. doi:10.1097/MD.0000000000036759.",
+      "Osowiecka K, Myszkowska-Ryciak J. The Influence of Nutritional Intervention in the Treatment of Hashimoto's Thyroiditis-A Systematic Review. Nutrients. 2023;15(4):1041. doi:10.3390/nu15041041."
+    ]
+  },
+  {
     "slug": "colesterol-ldl-trigliceridos-altos-puerto-rico",
     "category": "Salud Cardiovascular",
     "title": "Colesterol LDL y Triglicéridos Altos en Puerto Rico",
