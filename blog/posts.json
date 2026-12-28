@@ -1,5 +1,75 @@
 [
   {
+    "slug": "hipotiroidismo-salud-tiroidea-nutricion-puerto-rico",
+    "category": "Micronutrientes",
+    "title": "Hipotiroidismo y Tiroides en Puerto Rico: Selenio y Nutrición",
+    "date": "28 de diciembre de 2026",
+    "isoDate": "2026-12-28",
+    "readTime": "6 min de lectura",
+    "author": "Lcdo. Angel Belén, LND",
+    "summary": "Aprende cómo optimizar tu tiroides e hipotiroidismo en Puerto Rico con selenio, vitamina D y hierro, sin interferir con tu tratamiento de levotiroxina.",
+    "url": "/blog/articulos/hipotiroidismo-salud-tiroidea-nutricion-puerto-rico.html",
+    "sections": [
+      {
+        "heading": "Micronutrientes esenciales: Selenio, ferritina y el peligro del exceso de yodo",
+        "paragraphs": [
+          "El hipotiroidismo primario en Puerto Rico, con frecuencia originado por la tiroiditis autoinmune de Hashimoto, requiere un abordaje nutricional que va más allá de la simple ingesta calórica. La glándula tiroides presenta la mayor concentración de selenio por gramo de tejido en el cuerpo humano, ya que este oligoelemento es el componente central de las enzimas desyodinasas (responsables de convertir la hormona inactiva T4 en su forma activa T3) y de la glutatión peroxidasa, que protege a la glándula del estrés oxidativo generado durante la síntesis hormonal [1]. Metaanálisis recientes demuestran que la reposición de selenio en pacientes con deficiencia o autoinmunidad activa puede reducir significativamente los títulos de anticuerpos antiperoxidasa tiroidea (anti-TPO) [1, 2].",
+          "Por el contrario, existe el error común en el Caribe de recurrir a suplementos con altas dosis de yodo o algas marinas (kelp). El exceso de yodo puede desencadenar el fenómeno de Wolff-Chaikoff o exacerbar la inflamación tiroidea en personas predispuestas. Asimismo, la síntesis hormonal tiroidea depende críticamente de la enzima peroxidasa tiroidea (TPO), la cual requiere hierro hemínico para operar; por ello, una ferritina sérica disminuida compromete la función tiroidea y debe corregirse clínicamente antes de asumir refractariedad al tratamiento [2]."
+        ]
+      },
+      {
+        "heading": "El mito de los vegetales crucíferos y la absorción de la levotiroxina",
+        "paragraphs": [
+          "Una de las dudas más frecuentes en la consulta nutricional boricua es si alimentos como el repollo, el brócoli o la coliflor deben eliminarse por contener compuestos potencialmente bociógenos. No se recomienda eliminar de forma rutinaria estos vegetales en personas con función tiroidea normal o con hipotiroidismo tratado, especialmente cuando existe una ingesta adecuada de yodo: la evidencia disponible en humanos indica que su consumo habitual no altera de manera clínicamente relevante la TSH ni las hormonas tiroideas [3]. Además, conviene precisar el papel de la cocción: el calor inactiva principalmente la enzima mirosinasa vegetal —reduciendo la formación de algunos metabolitos goitrogénicos—, aunque no elimina los glucosinolatos en sentido general [3, 6]. El riesgo teórico se asocia sobre todo a consumos excesivos o concentrados, grandes cantidades de crucíferos crudos y deficiencia de yodo, por lo que no es necesario privarse de estas fuentes ricas en fibra y antioxidantes en porciones habituales [3, 6].",
+          "El verdadero desafío clínico reside en la farmacocinética de los comprimidos de levotiroxina sódica (como Synthroid). Aunque el efecto depende de la formulación, los alimentos y la consistencia del horario, tomar los comprimidos junto con ciertos nutrientes puede disminuir su absorción y volverla más variable [7, 8]. Por ello, la pauta más predecible para los comprimidos de levotiroxina es ingerirlos con agua en ayunas, idealmente 30 a 60 minutos antes del desayuno [7]. El calcio y el hierro reducen su absorción, por lo que se utiliza ampliamente una separación práctica de al menos 4 horas para suplementos con estos y otros minerales [8]; el café —incluso sin leche— también puede reducir su absorción y conviene separarlo aproximadamente 1 hora [7]. Asimismo, la leche puede interferir por su aporte de calcio, mientras que el impacto de la fibra depende de su cantidad y tipo: no hace falta eliminar la fibra de la alimentación, pero sí evitar grandes cantidades o suplementos de fibra justo con la dosis [7]. Las formulaciones líquidas o en cápsula blanda pueden ser menos sensibles a algunas de estas interacciones, aunque no deben asumirse equivalentes para todos los productos [8, 9]. En la práctica clínica, la clave es mantener un patrón de toma constante y revisar la TSH si cambia el horario, la formulación o la dieta [7]."
+        ]
+      },
+      {
+        "heading": "Vitamina D y modulación autoinmune en el paciente tiroideo",
+        "paragraphs": [
+          "A pesar del clima soleado de Puerto Rico, la deficiencia e insuficiencia de 25-hidroxivitamina D es altamente prevalente debido al trabajo en interiores y al uso continuo de protector solar. La vitamina D no solo interviene en la salud ósea, sino que actúa como un potente modulador inmunológico capaz de regular la diferenciación de linfocitos T colaboradores y atenuar la agresión autoinmune contra los tirocitos [4, 5].",
+          "Revisiones sistemáticas y metaanálisis han evidenciado que corregir los niveles séricos de vitamina D en pacientes con tiroiditis de Hashimoto disminuye los anticuerpos tiroideos y contribuye a la estabilidad metabólica general [4]. Todo plan nutricional para la tiroides debe sustentarse en análisis de laboratorio objetivos (perfil tiroideo completo, ferritina y 25(OH)D) para diseñar una intervención individualizada y segura [5]."
+        ]
+      }
+    ],
+    "practicalRecommendations": [
+      "<strong>Incorpora fuentes marinas y proteínas de alta calidad:</strong> Consume semanalmente pescados frescos locales como mero, chillo o atún, acompañados de huevos del país y pechuga de pollo, para obtener selenio orgánico, zinc y aminoácidos como la tirosina.",
+      "<strong>Incluye vegetales crucíferos en porciones habituales sin temor:</strong> No es necesario eliminar el repollo, el brócoli ni la coliflor si mantienes un consumo adecuado de yodo; puedes disfrutarlos en cantidades normales —crudos con moderación o salteados con aceite de oliva extra virgen y ajo, ya que el calor inactiva la mirosinasa vegetal— junto a vegetales locales como chayote o calabaza.",
+      "<strong>Mantén una rutina constante con los comprimidos de levotiroxina:</strong> Tómalos en ayunas con agua 30 a 60 minutos antes del desayuno, separa el café aproximadamente 1 hora, evita grandes cantidades o suplementos de fibra en la misma toma y distancia el calcio, el hierro, los multivitamínicos o antiácidos al menos 4 horas. Si cambias de horario, formulación o dieta, coordina con tu médico revisar la TSH.",
+      "<strong>Evalúa ferritina y vitamina D en tus laboratorios:</strong> Solicita en tu seguimiento clínico la medición de 25-hidroxivitamina D y ferritina sérica para corregir oportunamente deficiencias que impiden la adecuada conversión hormonal periférica."
+    ],
+    "supplementRecommendation": {
+      "eyebrow": "Protocolo Oficial Seleccionado • Lcdo. Angel Belén, LND",
+      "title": "Protocolo Clínico de Soporte Tiroideo y Micronutrientes",
+      "clinicalNote": "La suplementación con selenometionina orgánica y vitamina D3 colecalciferol solo debe instaurarse con laboratorios en mano, separando suplementos minerales como hierro, calcio o multivitamínicos al menos 4 horas de los comprimidos de levotiroxina [1, 4, 8].",
+      "lossAversionNote": "Comprar fórmulas tiroideas comerciales sin supervisión suele aportar dosis excesivas de yodo sintético que inflaman la glándula y compuestos de baja absorción que desestabilizan tus niveles de TSH.",
+      "benefits": [
+        "Selenometionina pura y vitamina D3 de alta biodisponibilidad certificadas por NSF y USP.",
+        "Fórmulas hipoalergénicas libres de excipientes que interfieran con la función gastrointestinal.",
+        "Garantía de potencia clínica y entrega directa climatizada a Puerto Rico."
+      ],
+      "trustBadges": [
+        "Grado Clínico Verificado",
+        "Envío Directo a Puerto Rico",
+        "Selección Oficial ABR Nutrition"
+      ],
+      "ctaLabel": "Acceder al Dispensario Clínico Oficial →",
+      "microGuarantee": "Despacho directo a Puerto Rico con almacenamiento climatizado garantizado.",
+      "shopUrl": "https://us.fullscript.com/s/abrnutrition/shop"
+    },
+    "references": [
+      "Huwiler VV, Maissen-Abgottspon S, Stanga Z, et al. Selenium Supplementation in Patients with Hashimoto Thyroiditis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials. Thyroid. 2024;34(3):295-313. doi:10.1089/thy.2023.0556.",
+      "Peng B, Wang W, Gu Q, et al. Effects of different supplements on Hashimoto's thyroiditis: a systematic review and network meta-analysis. Front Endocrinol (Lausanne). 2024;15:1445878. doi:10.3389/fendo.2024.1445878.",
+      "Galanty A, Grudzińska M, Paździora W, et al. Do Brassica Vegetables Affect Thyroid Function?-A Comprehensive Systematic Review. Int J Mol Sci. 2024;25(7):3988. doi:10.3390/ijms25073988.",
+      "Tang J, Shan S, Li F, et al. Effects of vitamin D supplementation on autoantibodies and thyroid function in patients with Hashimoto's thyroiditis: A systematic review and meta-analysis. Medicine (Baltimore). 2023;102(52):e36759. doi:10.1097/MD.0000000000036759.",
+      "Osowiecka K, Myszkowska-Ryciak J. The Influence of Nutritional Intervention in the Treatment of Hashimoto's Thyroiditis-A Systematic Review. Nutrients. 2023;15(4):1041. doi:10.3390/nu15041041.",
+      "Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-258. doi:10.1093/nutrit/nuv110.",
+      "Centanni M, Duntas L, Feldt-Rasmussen U, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi:10.1530/ETJ-25-0123.",
+      "Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3):206. doi:10.3390/ph14030206.",
+      "Oteri V, Volpe S, Lopes M, et al. Therapeutic efficacy and patient compliance of levothyroxine liquid and softgel formulations taken with meals: a systematic review. Endocrine. 2025;87(1):48-58. doi:10.1007/s12020-024-04016-7."
+    ]
+  },
+  {
     "slug": "colesterol-ldl-trigliceridos-altos-puerto-rico",
     "category": "Salud Cardiovascular",
     "title": "Colesterol LDL y Triglicéridos Altos en Puerto Rico",
